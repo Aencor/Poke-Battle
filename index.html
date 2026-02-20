@@ -52,28 +52,38 @@
 <body>
 	<h1>Batalla Pokémon</h1>
 	
-	<div class="pokemon">
+	<div class="pokemon charmander">
 		<header class="poke-title">
 			<h2>Charmander</h2>
 		</header>
-		<div class="poke-img">
+		<div class="poke-img charmander-img">
 			<img src="img/Charmander_XY.gif" class="poke-imgs-char" alt="">
 			<img src="img/charmander.gif" class="poke-imgs-char img-ataque" alt="">
 		</div>
 		<footer class="poke-stats">
 			<h4>HP</h4>
-			<input type="text" value="110" class="hp-charmander">
+			<input 
+				type="hidden" 
+				class="charmander-lvl" 
+				data-lvl="3" 
+				data-atk="3" 
+				data-def="1" 
+				data-spatk="5" 
+				data-spdef="2" 
+				data-speed="6" 
+				data-luck="1" 
+				data-type="fire" 
+				value="1">
+			<input type="text" value="0" class="hp-charmander pokemon-hp">
 			<form class="attacks" id="charmander">
-				<select name="ataque-char" id="ataque-char">
-					<option value="15">Flama</option>
-					<option value="40">Lanzallamas</option>
+				<select name="ataque-char" id="ataque-char" data-type="">
 				</select>
 				<input type="submit" value="Ataque" class="attack-btn-charmander">
 			</form>
 		</footer>
 	</div>
 	
-	<div class="pokemon">
+	<div class="pokemon squirtle">
 		<header class="poke-title">
 			<h2>Squirtle</h2>
 		</header>
@@ -83,11 +93,20 @@
 		</div>
 		<footer class="poke-stats">
 			<h4>HP</h4>
-			<input type="text" value="120" class="hp-squirtle">
+			<input 
+				type="hidden" 
+				class="squirtle-lvl" 
+				data-lvl="4" 
+				data-atk="2" 
+				data-def="6" 
+				data-spatk="3" 
+				data-spdef="5" 
+				data-speed="2" 
+				data-type="water" 
+				value="1">
+			<input type="text" value="0" class="hp-squirtle pokemon-hp">
 			<form class="attacks" id="squirtle">
 				<select name="ataque-squir" id="ataque-squir">
-					<option value="10">Burbuja</option>
-					<option value="50">Hidrobomba</option>
 				</select>
 				<input type="submit" value="Ataque" class="attack-btn-squirtle">
 			</form>
